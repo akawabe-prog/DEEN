@@ -1,0 +1,16 @@
+# 公開できないデータ（リポジトリに入れない）
+*.csv
+*.xlsx
+*.xls
+# メーカーから受け取る素材の原本・取得した画像
+originals/
+assets/img/maker/
+assets/img/products/
+assets/video/*
+!assets/video/.gitkeep
+deen-assets/
+# 確認用・作業用のファイル
+_publish.html
+_spa.html
+*.zip
+.DS_Store
